@@ -4,7 +4,7 @@ Biblioteca central de skills reutilizáveis e versionadas.
 
 - **[Skill Global](skills/skill-global/SKILL.md)**: orquestração geral, pesquisa verificável, diálogo intelectual e seleção de especialistas.
 - **[Skill Creator V2](skills/skill-creator/SKILL.md)**: criação, edição, avaliação e empacotamento de skills de uso avulso.
-- **[Universal Request Framework](skills/universal-request/README.md)**: descoberta guiada universal de solicitações pelo método I.C.E.R.A.V.E., com instalação e uso no Codex Desktop.
+- **[Request — Universal Request Framework](skills/request/README.md)**: descoberta guiada universal pelo método I.C.E.R.A.V.E.; invocação curta com `$request` no Codex Desktop.
 
 As skills são independentes. Este repositório guarda o código-fonte; publicar arquivos aqui **não** instala nem atualiza automaticamente skills em ChatGPT ou Codex.
 
